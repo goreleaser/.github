@@ -3,7 +3,7 @@
 | Project                           | Release                                                                                         | Time        |
 | --------------------------------- | ----------------------------------------------------------------------------------------------- | ----------- |
 | GoReleaser | [v2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7) | 5 days ago |
-| GoReleaser | [v2.21.0-cf0a85938-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-cf0a85938-nightly) | 3 days ago |
+| GoReleaser | [v2.21.0-a086113c2-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-a086113c2-nightly) | today |
 | GoReleaser Pro | [v2.20.7](https://github.com/goreleaser/goreleaser-pro/releases/tag/v2.20.7) | 5 days ago |
 | GoReleaser Pro | [v2.21.0-0a9db041b-nightly](https://github.com/goreleaser/goreleaser-pro/releases/tag/v2.21.0-0a9db041b-nightly) | 4 days ago |
 | nFPM | [v2.49.2](https://github.com/goreleaser/nfpm/releases/tag/v2.49.2) | 2 weeks ago |
